@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.mov
+sound.wav
+film.mp4
