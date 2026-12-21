@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "The Flag That Wasn't Waving: a frame-by-frame motion study of the Apollo 11 flag"
+message: "If you use this to win an argument, please tell me how it went."
+type: dataset
+authors:
+  - alias: 0x_stat1x
+    website: "https://x.com/0x_stat1x"
+repository-code: "https://github.com/stat1xxx/Astra-6-3-moon-flag"
+version: "1.0"
+date-released: "2026-12-21"
+keywords:
+  - Apollo 11
+  - motion tracking
+  - computer vision
+  - Moon landing
+  - flag
